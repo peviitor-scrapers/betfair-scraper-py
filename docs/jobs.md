@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIRILE A-F. ET.4 |
 | Website | [https://www.betfairromania.ro](https://www.betfairromania.ro) |
 | Careers | [https://www.betfairromania.ro/jobs](https://www.betfairromania.ro/jobs) |
-| Last Scraped | 2026-11-27 |
+| Last Scraped | 2026-11-28 |
 
 ## Current Job Listings (9)
 
-_Generated: 2026-11-27T15:41:34.587268+00:00_
+_Generated: 2026-11-28T14:37:26.105047+00:00_
 
 ### Senior Cyber Controls Engineer - Flutter UKI, Hybrid
 
