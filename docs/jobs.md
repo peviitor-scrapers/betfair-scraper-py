@@ -10,36 +10,22 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIRILE A-F. ET.4 |
 | Website | [https://www.betfairromania.ro](https://www.betfairromania.ro) |
 | Careers | [https://www.betfairromania.ro/jobs](https://www.betfairromania.ro/jobs) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (9)
+## Current Job Listings (8)
 
-_Generated: 2026-11-28T14:37:26.105047+00:00_
+_Generated: 2026-12-04T12:30:37.300804+00:00_
+
+### Senior QA Data Engineer - FanDuel, Hybrid
+
+- **URL:** [https://www.betfairromania.ro/jobs/jr142770/senior-qa-data-engineer-fanduel-hybrid/](https://www.betfairromania.ro/jobs/jr142770/senior-qa-data-engineer-fanduel-hybrid/)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
 
 ### Senior Cyber Controls Engineer - Flutter UKI, Hybrid
 
 - **URL:** [https://www.betfairromania.ro/jobs/jr138629/senior-cyber-controls-engineer-flutter-uki-hybrid/](https://www.betfairromania.ro/jobs/jr138629/senior-cyber-controls-engineer-flutter-uki-hybrid/)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### HR Knowledge & Effectiveness Specialist - Flutter Functions (12 months), Hybrid
-
-- **URL:** [https://www.betfairromania.ro/jobs/jr142416/hr-knowledge-effectiveness-specialist-flutter-functions-12-months-hybrid/](https://www.betfairromania.ro/jobs/jr142416/hr-knowledge-effectiveness-specialist-flutter-functions-12-months-hybrid/)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### HR Knowledge Specialist - Flutter Functions (12 months), Hybrid
-
-- **URL:** [https://www.betfairromania.ro/jobs/jr142396/hr-knowledge-specialist-flutter-functions-12-months-hybrid/](https://www.betfairromania.ro/jobs/jr142396/hr-knowledge-specialist-flutter-functions-12-months-hybrid/)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Software Engineer - Flutter Studios, Hybrid
-
-- **URL:** [https://www.betfairromania.ro/jobs/jr141276/software-engineer-flutter-studios-hybrid/](https://www.betfairromania.ro/jobs/jr141276/software-engineer-flutter-studios-hybrid/)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
@@ -51,9 +37,23 @@ _Generated: 2026-11-28T14:37:26.105047+00:00_
 - **Location:** Cluj-Napoca
 - **Status:** scraped
 
-### Senior Incident Responder, Cyber Security - Flutter Functions, Hybrid & Remote
+### Senior Incident Responder, Cyber Security - Flutter Functions, Hybrid
 
-- **URL:** [https://www.betfairromania.ro/jobs/jr141356/senior-incident-responder-cyber-security-flutter-functions-hybrid-remote/](https://www.betfairromania.ro/jobs/jr141356/senior-incident-responder-cyber-security-flutter-functions-hybrid-remote/)
+- **URL:** [https://www.betfairromania.ro/jobs/jr141356/senior-incident-responder-cyber-security-flutter-functions-hybrid/](https://www.betfairromania.ro/jobs/jr141356/senior-incident-responder-cyber-security-flutter-functions-hybrid/)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Software Architect - FanDuel, Hybrid
+
+- **URL:** [https://www.betfairromania.ro/jobs/jr133930/software-architect-fanduel-hybrid/](https://www.betfairromania.ro/jobs/jr133930/software-architect-fanduel-hybrid/)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### Software Engineer - Flutter Studios, Hybrid
+
+- **URL:** [https://www.betfairromania.ro/jobs/jr141276/software-engineer-flutter-studios-hybrid/](https://www.betfairromania.ro/jobs/jr141276/software-engineer-flutter-studios-hybrid/)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped
@@ -68,13 +68,6 @@ _Generated: 2026-11-28T14:37:26.105047+00:00_
 ### Data Engineer - Flutter Functions, Hybrid
 
 - **URL:** [https://www.betfairromania.ro/jobs/jr139663/data-engineer-flutter-functions-hybrid/](https://www.betfairromania.ro/jobs/jr139663/data-engineer-flutter-functions-hybrid/)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Software Architect - FanDuel, Hybrid
-
-- **URL:** [https://www.betfairromania.ro/jobs/jr133930/software-architect-fanduel-hybrid/](https://www.betfairromania.ro/jobs/jr133930/software-architect-fanduel-hybrid/)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped

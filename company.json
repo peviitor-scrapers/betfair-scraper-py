@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-11-28T14:37:20.097066+00:00",
+  "validatedAt": "2026-12-04T12:30:33.438458+00:00",
   "source": "ANAF",
   "brand": "Betfair",
   "anaf": {
@@ -59,20 +59,10 @@
   "peviitor": {
     "id": "22201773",
     "company": "BETFAIR ROMANIA DEVELOPMENT SRL",
-    "brand": "Betfair",
-    "status": "activ",
-    "location": [
-      "JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIRILE A-F. ET.4"
-    ],
     "website": [
-      "https://www.betfairromania.ro"
+      "https://betfairromania.ro"
     ],
-    "career": [
-      "https://www.betfairromania.ro/jobs"
-    ],
-    "lastScraped": "2026-11-27",
-    "scraperFile": "https://github.com/peviitor-scrapers/betfair-scraper-py/actions/workflows/scrape.yml",
-    "_version_": 1883026584291508224,
+    "_version_": 1883585618226708480,
     "_root_": "22201773"
   },
   "summary": {
