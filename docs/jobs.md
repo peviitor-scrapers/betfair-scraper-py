@@ -10,11 +10,18 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIRILE A-F. ET.4 |
 | Website | [https://www.betfairromania.ro](https://www.betfairromania.ro) |
 | Careers | [https://www.betfairromania.ro/jobs](https://www.betfairromania.ro/jobs) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-06T14:45:45.041742+00:00_
+_Generated: 2026-12-07T17:40:27.652666+00:00_
+
+### Senior Enterprise Infrastructure Engineer - Flutter UKI, Hybrid
+
+- **URL:** [https://www.betfairromania.ro/jobs/jr142653/senior-enterprise-infrastructure-engineer-flutter-uki-hybrid/](https://www.betfairromania.ro/jobs/jr142653/senior-enterprise-infrastructure-engineer-flutter-uki-hybrid/)
+- **Work Mode:** on-site
+- **Location:** Cluj-Napoca
+- **Status:** scraped
 
 ### Senior QA Data Engineer - FanDuel, Hybrid
 
@@ -54,13 +61,6 @@ _Generated: 2026-12-06T14:45:45.041742+00:00_
 ### Software Engineer - Flutter Studios, Hybrid
 
 - **URL:** [https://www.betfairromania.ro/jobs/jr141276/software-engineer-flutter-studios-hybrid/](https://www.betfairromania.ro/jobs/jr141276/software-engineer-flutter-studios-hybrid/)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### Lead Legal Counsel - Flutter Functions, Hybrid
-
-- **URL:** [https://www.betfairromania.ro/jobs/jr141837/lead-legal-counsel-flutter-functions-hybrid/](https://www.betfairromania.ro/jobs/jr141837/lead-legal-counsel-flutter-functions-hybrid/)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Status:** scraped

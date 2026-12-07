@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-06T14:45:40.472847+00:00",
+  "validatedAt": "2026-12-07T17:40:18.120354+00:00",
   "source": "ANAF",
   "brand": "Betfair",
   "anaf": {
@@ -62,7 +62,9 @@
     "brand": "Betfair",
     "status": "activ",
     "location": [
-      "JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIRILE A-F. ET.4"
+      "judet: Cluj",
+      "localitate: Municipiul Cluj-Napoca",
+      "adresa: România, Cluj, Municipiul Cluj-Napoca, 21 DECEMBRIE 1989, 77, 400604, clădirile A-F, et.4"
     ],
     "website": [
       "https://www.betfairromania.ro"
@@ -70,9 +72,12 @@
     "career": [
       "https://www.betfairromania.ro/jobs"
     ],
-    "lastScraped": "2026-12-05",
+    "lastScraped": "2026-12-06",
     "scraperFile": "https://github.com/peviitor-scrapers/betfair-scraper-py/actions/workflows/scrape.yml",
-    "_version_": 1883747927846813696,
+    "brands": [
+      "Betfair"
+    ],
+    "_version_": 1883905147205058560,
     "_root_": "22201773"
   },
   "summary": {
