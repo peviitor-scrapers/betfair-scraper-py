@@ -14,7 +14,7 @@
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-16T01:39:22.753377+00:00_
+_Generated: 2026-12-16T16:22:06.542077+00:00_
 
 ### Senior Endpoint Engineer - Flutter UKI, Hybrid
 
