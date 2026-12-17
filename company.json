@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-16T16:22:00.583961+00:00",
+  "validatedAt": "2026-12-17T11:58:36.554610+00:00",
   "source": "ANAF",
   "brand": "Betfair",
   "anaf": {
@@ -74,7 +74,7 @@
     "scraperFile": "https://github.com/peviitor-scrapers/betfair-scraper-py/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1884694939933081600,
+    "_version_": 1884750475005263872,
     "_root_": "22201773"
   },
   "summary": {
