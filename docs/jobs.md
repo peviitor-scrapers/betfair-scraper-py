@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIRILE A-F. ET.4 |
 | Website | [https://www.betfairromania.ro](https://www.betfairromania.ro) |
 | Careers | [https://www.betfairromania.ro/jobs](https://www.betfairromania.ro/jobs) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
 ## Current Job Listings (7)
 
-_Generated: 2026-12-20T11:17:05.896790+00:00_
+_Generated: 2026-12-21T13:38:52.858914+00:00_
 
 ### Senior Endpoint Engineer - Flutter UKI, Hybrid
 
