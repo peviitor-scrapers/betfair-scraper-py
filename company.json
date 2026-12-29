@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-28T14:56:03.007210+00:00",
+  "validatedAt": "2026-12-29T14:03:38.524522+00:00",
   "source": "ANAF",
   "brand": "Betfair",
   "anaf": {
@@ -70,11 +70,11 @@
     "career": [
       "https://www.betfairromania.ro/jobs"
     ],
-    "lastScraped": "2026-12-27",
+    "lastScraped": "2026-12-28",
     "scraperFile": "https://github.com/peviitor-scrapers/betfair-scraper-py/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1885731379140886528,
+    "_version_": 1885832230961414144,
     "_root_": "22201773"
   },
   "summary": {
